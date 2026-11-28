@@ -13,6 +13,19 @@ Algorithms used: **BFS, DFS, A\*** (stop-to-stop pathfinding) and
 
 ---
 
+## Team
+
+| Name | Roll No. |
+|---|---|
+| K.H.AJAY DEV | EC25I2017 |
+| MISHAL MOURIYA | EC25I2021 |
+| DAKSHESH.M | EC25I1021 |
+| V.JAIDEV | EC25B1121 |
+
+Course Instructor: Prof. Mukku Nisanth Kartheek
+
+---
+
 ## 1. How to run
 
 Requires Python 3.9+.
