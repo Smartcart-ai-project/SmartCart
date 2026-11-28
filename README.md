@@ -31,6 +31,8 @@ Course Instructor: Prof. Mukku Nisanth Kartheek
 Requires Python 3.9+.
 
 ```bash
+git clone https://github.com/Smartcart-ai-project/SmartCart.git
+cd SmartCart
 pip3 install -r requirements.txt
 python3 main.py          # the app
 python3 compare.py       # comparison table + graphs (saved in results/)
