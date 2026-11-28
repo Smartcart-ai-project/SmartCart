@@ -6,6 +6,8 @@ Shoppers waste time walking back and forth in large supermarkets. SmartCart show
 virtual supermarket, takes a shopping list, finds each product on its shelf, and
 plans a short route that collects everything and ends at the checkout.
 
+**Demo video (2 min):** [docs/SmartCart_Demo.mp4](docs/SmartCart_Demo.mp4)
+
 Algorithms used: **BFS, DFS, A\*** (stop-to-stop pathfinding) and
 **Hill Climbing** with an optional **random-restart** mode (choosing the order of items).
 
@@ -181,5 +183,6 @@ the order, constraints such as "frozen items last", and loading real store layou
 | `screenshots/` | Screenshots of the working app |
 | `requirements.txt` | Python dependencies |
 | `docs/SmartCart_Presentation.pptx` | Project presentation |
+| `docs/SmartCart_Demo.mp4` | 2-minute demo video of the working app |
 
 Each module can also be run on its own for a quick check, e.g. `python3 search.py`.
