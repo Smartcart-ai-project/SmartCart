@@ -1,0 +1,361 @@
+part,size,trial,method,route_length,cells_explored,neighbours_checked,saving_pct,time_ms
+pathfinding,5,0,BFS,125,1278,,,10.294
+pathfinding,5,0,DFS,711,976,,,8.081
+pathfinding,5,0,A*,125,183,,,1.646
+order,5,0,List order,125,,0,0.0,0.0
+order,5,0,Hill Climbing,69,,24,44.8,0.02
+order,5,0,HC + Restarts,69,,235,44.8,0.124
+pathfinding,5,1,BFS,105,961,,,6.385
+pathfinding,5,1,DFS,759,1160,,,8.209
+pathfinding,5,1,A*,105,113,,,1.393
+order,5,1,List order,105,,0,0.0,0.0
+order,5,1,Hill Climbing,67,,25,36.19,0.015
+order,5,1,HC + Restarts,55,,229,47.62,0.119
+pathfinding,5,2,BFS,85,725,,,7.578
+pathfinding,5,2,DFS,515,1038,,,8.251
+pathfinding,5,2,A*,85,130,,,1.974
+order,5,2,List order,85,,0,0.0,0.0
+order,5,2,Hill Climbing,79,,11,7.06,0.009
+order,5,2,HC + Restarts,79,,224,7.06,0.106
+pathfinding,5,3,BFS,137,1308,,,8.328
+pathfinding,5,3,DFS,845,1228,,,9.419
+pathfinding,5,3,A*,137,177,,,1.849
+order,5,3,List order,137,,0,0.0,0.0
+order,5,3,Hill Climbing,73,,32,46.72,0.018
+order,5,3,HC + Restarts,73,,259,46.72,0.15
+pathfinding,5,4,BFS,77,673,,,5.757
+pathfinding,5,4,DFS,631,1074,,,8.334
+pathfinding,5,4,A*,77,107,,,1.551
+order,5,4,List order,77,,0,0.0,0.0
+order,5,4,Hill Climbing,77,,10,0.0,0.008
+order,5,4,HC + Restarts,73,,163,5.19,0.117
+pathfinding,5,5,BFS,93,878,,,5.797
+pathfinding,5,5,DFS,765,1043,,,9.364
+pathfinding,5,5,A*,93,119,,,1.404
+order,5,5,List order,93,,0,0.0,0.0
+order,5,5,Hill Climbing,87,,15,6.45,0.01
+order,5,5,HC + Restarts,49,,222,47.31,0.108
+pathfinding,5,6,BFS,111,1036,,,6.961
+pathfinding,5,6,DFS,603,784,,,7.406
+pathfinding,5,6,A*,111,133,,,1.568
+order,5,6,List order,111,,0,0.0,0.0
+order,5,6,Hill Climbing,75,,17,32.43,0.01
+order,5,6,HC + Restarts,75,,227,32.43,0.108
+pathfinding,5,7,BFS,107,1025,,,6.735
+pathfinding,5,7,DFS,835,1152,,,9.096
+pathfinding,5,7,A*,107,121,,,1.533
+order,5,7,List order,107,,0,0.0,0.0
+order,5,7,Hill Climbing,77,,32,28.04,0.016
+order,5,7,HC + Restarts,77,,248,28.04,0.115
+pathfinding,5,8,BFS,127,1375,,,6.947
+pathfinding,5,8,DFS,805,1046,,,8.817
+pathfinding,5,8,A*,127,137,,,1.512
+order,5,8,List order,127,,0,0.0,0.0
+order,5,8,Hill Climbing,73,,37,42.52,0.019
+order,5,8,HC + Restarts,73,,320,42.52,0.162
+pathfinding,5,9,BFS,95,938,,,5.748
+pathfinding,5,9,DFS,651,924,,,7.086
+pathfinding,5,9,A*,95,176,,,1.505
+order,5,9,List order,95,,0,0.0,0.0
+order,5,9,Hill Climbing,77,,24,18.95,0.013
+order,5,9,HC + Restarts,71,,214,25.26,0.107
+pathfinding,5,10,BFS,109,1131,,,6.49
+pathfinding,5,10,DFS,851,1203,,,10.534
+pathfinding,5,10,A*,109,165,,,1.676
+order,5,10,List order,109,,0,0.0,0.0
+order,5,10,Hill Climbing,73,,37,33.03,0.018
+order,5,10,HC + Restarts,73,,281,33.03,0.126
+pathfinding,5,11,BFS,127,1287,,,7.467
+pathfinding,5,11,DFS,709,885,,,7.771
+pathfinding,5,11,A*,127,205,,,1.808
+order,5,11,List order,127,,0,0.0,0.0
+order,5,11,Hill Climbing,73,,28,42.52,0.015
+order,5,11,HC + Restarts,73,,203,42.52,0.126
+pathfinding,5,12,BFS,115,1144,,,6.084
+pathfinding,5,12,DFS,803,1143,,,26.508
+pathfinding,5,12,A*,115,121,,,1.414
+order,5,12,List order,115,,0,0.0,0.0
+order,5,12,Hill Climbing,73,,27,36.52,0.017
+order,5,12,HC + Restarts,59,,234,48.7,0.139
+pathfinding,5,13,BFS,89,723,,,6.516
+pathfinding,5,13,DFS,847,1349,,,10.317
+pathfinding,5,13,A*,89,164,,,1.885
+order,5,13,List order,89,,0,0.0,0.0
+order,5,13,Hill Climbing,71,,14,20.22,0.01
+order,5,13,HC + Restarts,71,,182,20.22,0.104
+pathfinding,5,14,BFS,135,1275,,,7.631
+pathfinding,5,14,DFS,677,988,,,9.47
+pathfinding,5,14,A*,135,219,,,1.935
+order,5,14,List order,135,,0,0.0,0.0
+order,5,14,Hill Climbing,105,,22,22.22,0.014
+order,5,14,HC + Restarts,81,,216,40.0,0.121
+pathfinding,5,15,BFS,99,948,,,5.678
+pathfinding,5,15,DFS,609,685,,,7.979
+pathfinding,5,15,A*,99,137,,,1.425
+order,5,15,List order,99,,0,0.0,0.0
+order,5,15,Hill Climbing,51,,14,48.48,0.009
+order,5,15,HC + Restarts,51,,225,48.48,0.12
+pathfinding,5,16,BFS,105,1013,,,6.505
+pathfinding,5,16,DFS,815,1102,,,9.25
+pathfinding,5,16,A*,105,141,,,1.468
+order,5,16,List order,105,,0,0.0,0.0
+order,5,16,Hill Climbing,55,,21,47.62,0.013
+order,5,16,HC + Restarts,55,,221,47.62,0.116
+pathfinding,5,17,BFS,107,1011,,,6.152
+pathfinding,5,17,DFS,669,799,,,7.726
+pathfinding,5,17,A*,107,142,,,1.459
+order,5,17,List order,107,,0,0.0,0.0
+order,5,17,Hill Climbing,75,,22,29.91,0.012
+order,5,17,HC + Restarts,61,,221,42.99,0.116
+pathfinding,5,18,BFS,121,1124,,,7.077
+pathfinding,5,18,DFS,587,683,,,7.093
+pathfinding,5,18,A*,121,165,,,1.82
+order,5,18,List order,121,,0,0.0,0.0
+order,5,18,Hill Climbing,89,,11,26.45,0.008
+order,5,18,HC + Restarts,89,,211,26.45,0.114
+pathfinding,5,19,BFS,85,688,,,7.682
+pathfinding,5,19,DFS,681,816,,,7.3
+pathfinding,5,19,A*,85,142,,,1.998
+order,5,19,List order,85,,0,0.0,0.0
+order,5,19,Hill Climbing,85,,10,0.0,0.007
+order,5,19,HC + Restarts,85,,266,0.0,0.154
+pathfinding,10,0,BFS,173,1741,,,18.721
+pathfinding,10,0,DFS,1701,2305,,,32.422
+pathfinding,10,0,A*,173,251,,,4.815
+order,10,0,List order,173,,0,0.0,0.0
+order,10,0,Hill Climbing,95,,364,45.09,0.192
+order,10,0,HC + Restarts,95,,2002,45.09,1.164
+pathfinding,10,1,BFS,197,1949,,,21.763
+pathfinding,10,1,DFS,1407,2105,,,29.145
+pathfinding,10,1,A*,197,284,,,5.064
+order,10,1,List order,197,,0,0.0,0.0
+order,10,1,Hill Climbing,105,,213,46.7,0.11
+order,10,1,HC + Restarts,93,,1824,52.79,0.997
+pathfinding,10,2,BFS,187,1900,,,32.782
+pathfinding,10,2,DFS,1369,2195,,,36.053
+pathfinding,10,2,A*,187,291,,,4.958
+order,10,2,List order,187,,0,0.0,0.0
+order,10,2,Hill Climbing,101,,217,45.99,0.121
+order,10,2,HC + Restarts,87,,2238,53.48,1.209
+pathfinding,10,3,BFS,195,1971,,,21.916
+pathfinding,10,3,DFS,1683,2255,,,32.255
+pathfinding,10,3,A*,195,352,,,5.976
+order,10,3,List order,195,,0,0.0,0.0
+order,10,3,Hill Climbing,119,,155,38.97,0.09
+order,10,3,HC + Restarts,101,,1848,48.21,1.009
+pathfinding,10,4,BFS,139,1235,,,18.301
+pathfinding,10,4,DFS,1437,1987,,,30.085
+pathfinding,10,4,A*,139,165,,,4.367
+order,10,4,List order,139,,0,0.0,0.0
+order,10,4,Hill Climbing,109,,118,21.58,0.068
+order,10,4,HC + Restarts,93,,1731,33.09,1.041
+pathfinding,10,5,BFS,133,1122,,,18.032
+pathfinding,10,5,DFS,1135,1545,,,28.139
+pathfinding,10,5,A*,133,209,,,4.443
+order,10,5,List order,133,,0,0.0,0.0
+order,10,5,Hill Climbing,105,,106,21.05,0.063
+order,10,5,HC + Restarts,89,,2030,33.08,1.149
+pathfinding,10,6,BFS,203,2002,,,22.389
+pathfinding,10,6,DFS,1257,1699,,,29.398
+pathfinding,10,6,A*,203,255,,,4.877
+order,10,6,List order,203,,0,0.0,0.0
+order,10,6,Hill Climbing,105,,181,48.28,0.101
+order,10,6,HC + Restarts,105,,1974,48.28,1.068
+pathfinding,10,7,BFS,167,1553,,,19.566
+pathfinding,10,7,DFS,1615,2481,,,34.488
+pathfinding,10,7,A*,167,314,,,5.82
+order,10,7,List order,167,,0,0.0,0.0
+order,10,7,Hill Climbing,115,,154,31.14,0.088
+order,10,7,HC + Restarts,99,,1598,40.72,0.886
+pathfinding,10,8,BFS,187,1852,,,21.692
+pathfinding,10,8,DFS,1401,1805,,,27.99
+pathfinding,10,8,A*,187,248,,,4.914
+order,10,8,List order,187,,0,0.0,0.0
+order,10,8,Hill Climbing,111,,286,40.64,0.156
+order,10,8,HC + Restarts,97,,2016,48.13,1.095
+pathfinding,10,9,BFS,225,2239,,,23.748
+pathfinding,10,9,DFS,1567,2054,,,28.251
+pathfinding,10,9,A*,225,311,,,5.901
+order,10,9,List order,225,,0,0.0,0.0
+order,10,9,Hill Climbing,113,,156,49.78,0.104
+order,10,9,HC + Restarts,113,,1948,49.78,1.089
+pathfinding,10,10,BFS,181,1732,,,21.476
+pathfinding,10,10,DFS,1141,1547,,,25.84
+pathfinding,10,10,A*,181,274,,,5.551
+order,10,10,List order,181,,0,0.0,0.0
+order,10,10,Hill Climbing,111,,313,38.67,0.195
+order,10,10,HC + Restarts,101,,2452,44.2,1.318
+pathfinding,10,11,BFS,211,2090,,,25.83
+pathfinding,10,11,DFS,1439,1769,,,29.001
+pathfinding,10,11,A*,211,300,,,7.216
+order,10,11,List order,211,,0,0.0,0.0
+order,10,11,Hill Climbing,129,,190,38.86,0.115
+order,10,11,HC + Restarts,93,,1757,55.92,1.047
+pathfinding,10,12,BFS,171,1554,,,22.129
+pathfinding,10,12,DFS,1163,1606,,,26.17
+pathfinding,10,12,A*,171,236,,,5.338
+order,10,12,List order,171,,0,0.0,0.0
+order,10,12,Hill Climbing,137,,96,19.88,0.078
+order,10,12,HC + Restarts,113,,1687,33.92,1.246
+pathfinding,10,13,BFS,239,2486,,,23.253
+pathfinding,10,13,DFS,1351,1787,,,30.028
+pathfinding,10,13,A*,239,407,,,5.306
+order,10,13,List order,239,,0,0.0,0.0
+order,10,13,Hill Climbing,115,,281,51.88,0.151
+order,10,13,HC + Restarts,107,,2031,55.23,1.129
+pathfinding,10,14,BFS,187,1930,,,23.171
+pathfinding,10,14,DFS,1323,1767,,,60.258
+pathfinding,10,14,A*,187,314,,,6.523
+order,10,14,List order,187,,0,0.0,0.0
+order,10,14,Hill Climbing,113,,254,39.57,0.181
+order,10,14,HC + Restarts,99,,2022,47.06,1.148
+pathfinding,10,15,BFS,247,2303,,,25.348
+pathfinding,10,15,DFS,1357,1579,,,26.746
+pathfinding,10,15,A*,247,335,,,6.98
+order,10,15,List order,247,,0,0.0,0.0
+order,10,15,Hill Climbing,127,,121,48.58,0.074
+order,10,15,HC + Restarts,109,,2292,55.87,1.304
+pathfinding,10,16,BFS,197,1902,,,21.146
+pathfinding,10,16,DFS,1487,2121,,,31.193
+pathfinding,10,16,A*,197,239,,,5.082
+order,10,16,List order,197,,0,0.0,0.0
+order,10,16,Hill Climbing,99,,354,49.75,0.188
+order,10,16,HC + Restarts,99,,2065,49.75,1.166
+pathfinding,10,17,BFS,221,2289,,,25.575
+pathfinding,10,17,DFS,1493,2144,,,27.248
+pathfinding,10,17,A*,221,389,,,6.146
+order,10,17,List order,221,,0,0.0,0.0
+order,10,17,Hill Climbing,137,,192,38.01,0.108
+order,10,17,HC + Restarts,107,,2335,51.58,1.29
+pathfinding,10,18,BFS,179,1641,,,23.053
+pathfinding,10,18,DFS,1341,2240,,,30.38
+pathfinding,10,18,A*,179,266,,,5.57
+order,10,18,List order,179,,0,0.0,0.0
+order,10,18,Hill Climbing,137,,195,23.46,0.108
+order,10,18,HC + Restarts,125,,1642,30.17,0.924
+pathfinding,10,19,BFS,191,2046,,,23.199
+pathfinding,10,19,DFS,1643,2398,,,30.048
+pathfinding,10,19,A*,191,339,,,5.272
+order,10,19,List order,191,,0,0.0,0.0
+order,10,19,Hill Climbing,105,,278,45.03,0.152
+order,10,19,HC + Restarts,105,,2330,45.03,1.295
+pathfinding,15,0,BFS,315,3109,,,44.699
+pathfinding,15,0,DFS,2091,3018,,,66.396
+pathfinding,15,0,A*,315,446,,,11.486
+order,15,0,List order,315,,0,0.0,0.0
+order,15,0,Hill Climbing,173,,678,45.08,0.461
+order,15,0,HC + Restarts,137,,5480,56.51,3.912
+pathfinding,15,1,BFS,335,3297,,,47.491
+pathfinding,15,1,DFS,1989,2672,,,64.736
+pathfinding,15,1,A*,335,479,,,12.143
+order,15,1,List order,335,,0,0.0,0.0
+order,15,1,Hill Climbing,159,,929,52.54,0.662
+order,15,1,HC + Restarts,133,,6881,60.3,4.654
+pathfinding,15,2,BFS,287,2892,,,47.887
+pathfinding,15,2,DFS,1871,2866,,,63.969
+pathfinding,15,2,A*,287,490,,,12.019
+order,15,2,List order,287,,0,0.0,0.0
+order,15,2,Hill Climbing,159,,556,44.6,0.376
+order,15,2,HC + Restarts,135,,6464,52.96,4.389
+pathfinding,15,3,BFS,293,3042,,,44.323
+pathfinding,15,3,DFS,2129,2677,,,60.586
+pathfinding,15,3,A*,293,420,,,11.193
+order,15,3,List order,293,,0,0.0,0.0
+order,15,3,Hill Climbing,149,,1100,49.15,0.754
+order,15,3,HC + Restarts,127,,7454,56.66,5.012
+pathfinding,15,4,BFS,287,2871,,,45.235
+pathfinding,15,4,DFS,1945,2475,,,84.069
+pathfinding,15,4,A*,287,409,,,11.329
+order,15,4,List order,287,,0,0.0,0.0
+order,15,4,Hill Climbing,169,,491,41.11,0.329
+order,15,4,HC + Restarts,149,,5966,48.08,3.953
+pathfinding,15,5,BFS,255,2487,,,41.312
+pathfinding,15,5,DFS,2193,2944,,,66.29
+pathfinding,15,5,A*,255,491,,,11.476
+order,15,5,List order,255,,0,0.0,0.0
+order,15,5,Hill Climbing,149,,581,41.57,0.423
+order,15,5,HC + Restarts,133,,6458,47.84,4.288
+pathfinding,15,6,BFS,279,2939,,,41.887
+pathfinding,15,6,DFS,1963,2939,,,55.005
+pathfinding,15,6,A*,279,439,,,10.028
+order,15,6,List order,279,,0,0.0,0.0
+order,15,6,Hill Climbing,157,,390,43.73,0.289
+order,15,6,HC + Restarts,135,,6056,51.61,3.971
+pathfinding,15,7,BFS,291,2967,,,42.642
+pathfinding,15,7,DFS,1977,2660,,,56.837
+pathfinding,15,7,A*,291,462,,,13.545
+order,15,7,List order,291,,0,0.0,0.0
+order,15,7,Hill Climbing,161,,823,44.67,0.59
+order,15,7,HC + Restarts,135,,7555,53.61,5.199
+pathfinding,15,8,BFS,251,2541,,,51.252
+pathfinding,15,8,DFS,2055,2682,,,73.224
+pathfinding,15,8,A*,251,372,,,11.162
+order,15,8,List order,251,,0,0.0,0.0
+order,15,8,Hill Climbing,149,,755,40.64,0.535
+order,15,8,HC + Restarts,129,,5189,48.61,3.471
+pathfinding,15,9,BFS,271,2589,,,45.932
+pathfinding,15,9,DFS,2351,3388,,,66.752
+pathfinding,15,9,A*,271,443,,,11.974
+order,15,9,List order,271,,0,0.0,0.0
+order,15,9,Hill Climbing,181,,490,33.21,0.331
+order,15,9,HC + Restarts,139,,7101,48.71,4.824
+pathfinding,15,10,BFS,287,2767,,,40.894
+pathfinding,15,10,DFS,1927,2632,,,59.484
+pathfinding,15,10,A*,287,374,,,10.361
+order,15,10,List order,287,,0,0.0,0.0
+order,15,10,Hill Climbing,147,,557,48.78,0.376
+order,15,10,HC + Restarts,127,,8531,55.75,5.81
+pathfinding,15,11,BFS,241,2187,,,44.58
+pathfinding,15,11,DFS,1947,2732,,,91.498
+pathfinding,15,11,A*,241,333,,,11.986
+order,15,11,List order,241,,0,0.0,0.0
+order,15,11,Hill Climbing,147,,765,39.0,0.515
+order,15,11,HC + Restarts,131,,6793,45.64,11.618
+pathfinding,15,12,BFS,253,2557,,,42.971
+pathfinding,15,12,DFS,2209,3097,,,58.664
+pathfinding,15,12,A*,253,414,,,10.824
+order,15,12,List order,253,,0,0.0,0.0
+order,15,12,Hill Climbing,149,,460,41.11,0.353
+order,15,12,HC + Restarts,141,,6104,44.27,4.085
+pathfinding,15,13,BFS,291,3031,,,43.208
+pathfinding,15,13,DFS,2151,2781,,,83.86
+pathfinding,15,13,A*,291,344,,,16.011
+order,15,13,List order,291,,0,0.0,0.0
+order,15,13,Hill Climbing,167,,296,42.61,0.276
+order,15,13,HC + Restarts,141,,5600,51.55,4.508
+pathfinding,15,14,BFS,301,3148,,,43.168
+pathfinding,15,14,DFS,2175,3396,,,63.548
+pathfinding,15,14,A*,301,451,,,10.266
+order,15,14,List order,301,,0,0.0,0.0
+order,15,14,Hill Climbing,135,,846,55.15,0.602
+order,15,14,HC + Restarts,131,,6446,56.48,4.337
+pathfinding,15,15,BFS,285,2692,,,46.613
+pathfinding,15,15,DFS,2165,3137,,,62.599
+pathfinding,15,15,A*,285,353,,,12.032
+order,15,15,List order,285,,0,0.0,0.0
+order,15,15,Hill Climbing,177,,370,37.89,0.251
+order,15,15,HC + Restarts,141,,4660,50.53,3.334
+pathfinding,15,16,BFS,261,2473,,,41.498
+pathfinding,15,16,DFS,1821,2464,,,55.059
+pathfinding,15,16,A*,261,389,,,10.674
+order,15,16,List order,261,,0,0.0,0.0
+order,15,16,Hill Climbing,153,,503,41.38,0.366
+order,15,16,HC + Restarts,131,,6930,49.81,4.749
+pathfinding,15,17,BFS,313,3149,,,44.274
+pathfinding,15,17,DFS,1753,2746,,,80.935
+pathfinding,15,17,A*,313,490,,,19.59
+order,15,17,List order,313,,0,0.0,0.0
+order,15,17,Hill Climbing,143,,567,54.31,0.411
+order,15,17,HC + Restarts,133,,5571,57.51,5.47
+pathfinding,15,18,BFS,265,2428,,,71.546
+pathfinding,15,18,DFS,2001,2922,,,58.765
+pathfinding,15,18,A*,265,370,,,10.858
+order,15,18,List order,265,,0,0.0,0.0
+order,15,18,Hill Climbing,163,,817,38.49,0.541
+order,15,18,HC + Restarts,139,,6887,47.55,4.683
+pathfinding,15,19,BFS,243,2218,,,45.903
+pathfinding,15,19,DFS,1863,3168,,,59.695
+pathfinding,15,19,A*,243,348,,,12.283
+order,15,19,List order,243,,0,0.0,0.0
+order,15,19,Hill Climbing,161,,420,33.74,0.287
+order,15,19,HC + Restarts,143,,6396,41.15,4.379

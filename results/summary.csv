@@ -1,0 +1,19 @@
+part,size,method,route_length,cells_explored,neighbours_checked,saving_pct,best_count,time_ms
+pathfinding,5,BFS,107.7,1027.05,,,,6.89
+pathfinding,5,DFS,718.4,1003.9,,,,9.4
+pathfinding,5,A*,107.7,149.85,,,,1.64
+pathfinding,10,BFS,191.5,1876.85,,,,22.65
+pathfinding,10,DFS,1415.5,1969.45,,,,31.26
+pathfinding,10,A*,191.5,288.95,,,,5.51
+pathfinding,15,BFS,280.2,2769.2,,,,45.87
+pathfinding,15,DFS,2028.8,2869.8,,,,66.6
+pathfinding,15,A*,280.2,415.85,,,,12.06
+order,5,List order,107.7,,0,0.0,1,0.0
+order,5,Hill Climbing,75.2,,21.65,28.51,13,0.01
+order,5,HC + Restarts,69.6,,230.05,33.85,20,0.12
+order,10,List order,191.5,,0,0.0,0,0.0
+order,10,Hill Climbing,114.4,,211.2,39.15,5,0.12
+order,10,HC + Restarts,101.5,,1991.1,46.07,20,1.13
+order,15,List order,280.2,,0,0.0,0,0.0
+order,15,Hill Climbing,157.4,,619.7,43.44,0,0.44
+order,15,HC + Restarts,135.5,,6426.1,51.26,20,4.83
