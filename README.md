@@ -22,7 +22,6 @@ Algorithms used: **BFS, DFS, A\*** (stop-to-stop pathfinding) and
 | DAKSHESH.M | EC25I1021 |
 | V.JAIDEV | EC25B1121 |
 
-Course Instructor: Prof. Mukku Nisanth Kartheek
 
 ---
 
